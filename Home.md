@@ -56,11 +56,13 @@ CDMH Project focused on data transformation from and to the 4 CDMs
 * •	CDMH Reference Database
 * •	Results Receipt and Ingestion
 * •	SDTM export
+
 **Transformational Mapping: **
 * •	CDMs-to-BRIDG mapping
 * •	CDMH/BRIDG-to-SDTM mapping
 * •	Controlled Terminologies
 * •	RxNorm to NDC
+
 **PCOR Research Community Support: **
 * •	Registration of cross-mappings to NCI Enterprise Vocabulary Service (EVS)
 * •	BRIDG updated with CDMH Data Elements 
@@ -77,8 +79,8 @@ Functional Proposal Summary – Red lines = Proposed Functionality (Grey Complet
 7. Agent local administration of inbound and outbound and local ETL process (not shown below)
  
  
-## Proposal
-Step 1 Investigator builds query and forwards to data partners
+## Project Outline
+### Step 1 Investigator builds query and forwards to data partners
 1.	Investigator uses CDMH Query Builder to define the query (available for use)
 2.	Query Translator transforms the query into a FHIR resource calls [NCATS/Adeptia?]
 a.	Question: should we continue to enhance the existing JavaScript query interface?
