@@ -170,31 +170,6 @@ a.	CRF will interface with EHR and clinician workflow through HL7 CDS Hooks
 
  
 
-Appendix Contacts
-IBM
-1.	Alexander (Sasha) Ananiev alexander@myarch.com
-2.	Hastak, Smita (FDA/CDER) (CTR) Smita.Hastak@fda.hhs.gov
-JHU
-1.	Harold Solbrig solbrig@jhu.edu
-2.	Christopher Chute chute@jhu.edu
-NCATS 
-1.	Gersing, Kenneth (NIH/NCATS) [E] kenneth.gersing@nih.gov
-2.	Deacy, Mariam (NIH/NCATS) [E] mariam.deacy@nih.gov
-3.	Schick, Lisa (NIH/NCATS) [C] lisa.schick@nih.gov
-4.	Hemadri, Raju (NIH/NCATS) [C] raju.hemadri@nih.gov
-Adeptia
-1.	Sandeep Naredla sandeep.naredla@adeptia.com
-2.	Krishna Kumar krishna.kumar@adeptia.com
-FDA
-1.	Rocca, Mitra (FDA/CDER) mitra.rocca@fda.hhs.gov
-2.	Gordon, Gideon (Scott) Gideon.Gordon@fda.hhs.gov
-CDC (Potential)
-ASPE proposal – interested in working with registries 
-1.	Michaels, Maria (CDC/DDPHSS/OD) <ktx2@cdc.gov>
-Transcelerate (Potential)
-Interested in the CDS hooks prospective project and incorporation of FHIR into study template
-1.	Rob DiCicco rob.dicicco@transceleratebiopharmainc.com
-
 
 Appendix HL7 relevant projects
 1.	Synthetic Data Sets/ FHIR servers: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
