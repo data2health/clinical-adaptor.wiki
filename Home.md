@@ -48,7 +48,7 @@ CDMH Project focused on data transformation from and to the 4 CDMs
 
 ### Phase I: CDMH Project Assets Created and available
 
-****Architecture Design and Software development:** **
+**Architecture Design and Software development:**
 * •	Architectural Approach
 * •	Query Builder 
 * •	Query Transformer (When complete will transform a CDMH query to the 4 CDMs)
@@ -57,13 +57,13 @@ CDMH Project focused on data transformation from and to the 4 CDMs
 * •	Results Receipt and Ingestion
 * •	SDTM export
 
-****Transformational Mapping: ****
+**Transformational Mapping:**
 * •	CDMs-to-BRIDG mapping
 * •	CDMH/BRIDG-to-SDTM mapping
 * •	Controlled Terminologies
 * •	RxNorm to NDC
 
-****PCOR Research Community Support: ****
+**PCOR Research Community Support:**
 * •	Registration of cross-mappings to NCI Enterprise Vocabulary Service (EVS)
 * •	BRIDG updated with CDMH Data Elements 
 * •	Education and Data Governance
