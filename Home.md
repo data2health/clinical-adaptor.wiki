@@ -1,4 +1,4 @@
-# Title: EMR RWD FOR FDA REGULATED SUBMISSION AND CLINICAL RESEARCH
+# Title: ? # EMR RWD FOR FDA REGULATED SUBMISSION AND CLINICAL RESEARCH
 
 ## Proposal: Use the FHIR Resource model to enhance the existing CDMH infrastructure for the collection of Real World Data (RWD) from EHR for line level STDM data submission to FDA
 
