@@ -40,30 +40,31 @@ FHIR Extraction Advantages
  
 Figure 1: FHIR Extraction allows more comprehensive data pull that from CDMs
 
-## Phase I; CDMH Project (Completed)
+## Phase I: CDMH Project (Completed)
 The initial project called CDMH, focused on data harmonization of the four Common Data Models. Four outbound queries were generated from each CDMH query; one for each common data model.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
 Figure 2: CDMH Project
 CDMH Project focused on data transformation from and to the 4 CDMs
 
-### Phase I: CDMH Project Assets Created and available from CDMH project
-**Architecture Design and Software development:** 
-•	Architectural Approach
-•	Query Builder 
-•	Query Transformer (When complete will transform a CDMH query to the 4 CDMs)
-•	CDMH Database (Based on a subset of BRIDG)
-•	CDMH Reference Database
-•	Results Receipt and Ingestion
-•	SDTM export
+### Phase I: CDMH Project Assets Created and available
+
+****Architecture Design and Software development:** **
+* •	Architectural Approach
+* •	Query Builder 
+* •	Query Transformer (When complete will transform a CDMH query to the 4 CDMs)
+* •	CDMH Database (Based on a subset of BRIDG)
+* •	CDMH Reference Database
+* •	Results Receipt and Ingestion
+* •	SDTM export
 **Transformational Mapping: **
-•	CDMs-to-BRIDG mapping
-•	CDMH/BRIDG-to-SDTM mapping
-•	Controlled Terminologies
-•	RxNorm to NDC
+* •	CDMs-to-BRIDG mapping
+* •	CDMH/BRIDG-to-SDTM mapping
+* •	Controlled Terminologies
+* •	RxNorm to NDC
 **PCOR Research Community Support: **
-•	Registration of cross-mappings to NCI Enterprise Vocabulary Service (EVS)
-•	BRIDG updated with CDMH Data Elements 
-•	Education and Data Governance
+* •	Registration of cross-mappings to NCI Enterprise Vocabulary Service (EVS)
+* •	BRIDG updated with CDMH Data Elements 
+* •	Education and Data Governance
  
 ## Phase II: Pluri-Potent FHIR Common Data Model
 Functional Proposal Summary – Red lines = Proposed Functionality (Grey Completed)
