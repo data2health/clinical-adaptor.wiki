@@ -1,11 +1,13 @@
-# Title: </#> EMR RWD FOR FDA REGULATED SUBMISSION AND CLINICAL RESEARCH
+## Title: EMR RWD FOR FDA REGULATED SUBMISSION AND CLINICAL RESEARCH
 
-## Proposal: Use the FHIR Resource model to enhance the existing CDMH infrastructure for the collection of Real World Data (RWD) from EHR for line level STDM data submission to FDA
+### Proposal: 
+Use the FHIR Resource model to enhance the existing CDMH infrastructure for the collection of Real World Data (RWD) from EHR for line level STDM data submission to **FDA**
 
-## Objective: Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified patient clinical data from EHR/EMR to the FDA in support of FDA's 21st Century Cures for RWD initiative.
-1.	Reduce loss of data integrity and granularity (see FHIR vs CDM image),
-2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
-3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
+### Objective: 
+Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified patient clinical data from EHR/EMR to the FDA in support of FDA's 21st Century Cures for RWD initiative.
+1. 1.	Reduce loss of data integrity and granularity (see FHIR vs CDM image),
+1. 2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
+1. 3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
 
 ## Proposed Data Flow:  
 EHR > De-identification > ETL to FHIR > FHIR to BRIDG > ETL to SDTM > FDA Submission
