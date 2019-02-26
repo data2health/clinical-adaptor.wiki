@@ -1,5 +1,5 @@
 ## Appendix Cancer Use Case
-`_ICD-9_`
+_ICD-9_
 
 SELECT count(prescribing.patid),prescribing.patid,prescribing.rx_quantity,    
       prescribing.raw_rx_med_name,diagnosis.dx,diagnosis.dx_type
