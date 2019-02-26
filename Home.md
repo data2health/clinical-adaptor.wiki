@@ -1,5 +1,5 @@
 ## Title: 
-EMR RWD FOR FDA REGULATED SUBMISSION AND CLINICAL RESEARCH
+**Pluri-Potent FHIR Common Data Model (Clinical Adapter)**
 
 ### Proposal: 
 Use the FHIR Resource model to enhance the existing CDMH infrastructure for the collection of Real World Data (RWD) from EHR for line level STDM data submission to **FDA**
@@ -40,14 +40,15 @@ FHIR Extraction Advantages
  
 Figure 1: FHIR Extraction allows more comprehensive data pull that from CDMs
 
-## Phase I; CDMH Project 
-The existing project called CDMH, focused on data harmonization of the four Common Data Models. Four outbound queries were generated from each CDMH query; one for each common data model.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
+## Phase I; CDMH Project (Complete)
+The initial project called CDMH, focused on data harmonization of the four Common Data Models. Four outbound queries were generated from each CDMH query; one for each common data model.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
  
 ## Figure 2: 
-CDMH focused on data transformation from and to the 4 CDMs
-Phase I: Assets Created and available from CDMH project
-Architecture Design and Software development: 
+CDMH Project focused on data transformation from and to the 4 CDMs
+
+### Phase I: CDMH Project Assets Created and available from CDMH project
+**Architecture Design and Software development:** 
 •	Architectural Approach
 •	Query Builder 
 •	Query Transformer (When complete will transform a CDMH query to the 4 CDMs)
@@ -55,19 +56,18 @@ Architecture Design and Software development:
 •	CDMH Reference Database
 •	Results Receipt and Ingestion
 •	SDTM export
-Transformational Mapping: 
+**Transformational Mapping: **
 •	CDMs-to-BRIDG mapping
 •	CDMH/BRIDG-to-SDTM mapping
 •	Controlled Terminologies
 •	RxNorm to NDC
-PCOR Research Community Support: 
+**PCOR Research Community Support: **
 •	Registration of cross-mappings to NCI Enterprise Vocabulary Service (EVS)
 •	BRIDG updated with CDMH Data Elements 
 •	Education and Data Governance
-
  
-
-## Phase II: Functional Proposal Summary – Red lines = Proposed Functionality (Grey Completed)
+## Phase II: Pluri-Potent FHIR Common Data Model (Clinical Adapter)
+Functional Proposal Summary – Red lines = Proposed Functionality (Grey Completed)
 1. Query Translator creates a universal “FHIR Query” based on the query built on the CDMH database
 2. Institution runs FHIR query against de-identified FHIR data warehouse. (line from FHIR query to De-identified FHIR Server API)
 3. FHIR to CDMH/BRDG Transformation
