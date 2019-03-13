@@ -16,7 +16,9 @@ Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resour
 
 
 ## Proposed Data Flow:  
-EHR > De-identification > ETL to FHIR > FHIR to BRIDG > ETL to SDTM > FDA Submission
+EHR > De-identification > ETL to FHIR Server > 
+Exports of FHIR Results in multiple formats i.e. CSV, FHIR Export, CDISC SDTM
+
 
 ## Assumptions:
 1.	FDA and NIH investigators want de-identified RWD for FDA submission and research 
