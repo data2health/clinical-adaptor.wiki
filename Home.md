@@ -11,28 +11,19 @@ Use the FHIR Resource model to enhance the reuse of Real-World Data (RWD):
 *	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
 5.	“FHIR Query” results are securely transported to the aggregation server
 6.	Aggregated query results exported in multiple formats for different use cases
-* 	FDA: Direct submission of RWD as an STDM data submission
-*	CDC: Surveillance Data to monitor cases of communicable diseases
-*	NIH: Investigative resource for scientific discovery and further analysis
+::* 	FDA: Direct submission of RWD as an STDM data submission
+::*	CDC: Surveillance Data to monitor cases of communicable diseases
+::*	NIH: Investigative resource for scientific discovery and further analysis
 
 ![sss](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
 
 ### Objective: 
-**Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified real-world data from EHR/EMR for secondary uses.
+Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified real-world data from EHR/EMR for secondary uses.
 1.	Reduce loss of data integrity and granularity (see FHIR vs CDM image),
 2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
 3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
 
 
-## Proposed Data Flow:  
-EHR > De-identification > ETL to FHIR Server > 
-Exports of FHIR Results in multiple formats i.e. CSV, FHIR Export, CDISC SDTM
-
-
-## Assumptions:
-1.	FDA and NIH investigators want de-identified RWD for FDA submission and research 
-2.	Data Partners will provide de-identified patient clinical data for FDA submissions
-3.	EHR's are capable of exporting patient data as HL7 FHIR resource instances.
 
 ## Workflow:  
 •	Investigator(s) will use existing CDMH tools to build queries. 
