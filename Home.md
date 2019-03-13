@@ -38,18 +38,18 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 The Clinical-Adapter project uses assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
 **Architecture Design and Software development:** 
-     * Query Builder 
-     * Query Transformer - single query to 4 CDM specific queries
-     * CDMH Database (Based on a subset of BRIDG)
-     * CDMH Reference Database
-     * Results Receipt and Ingestion
-     * CDSC SDTM file format
+* Query Builder 
+* Query Transformer - single query to 4 CDM specific queries
+* CDMH Database (Based on a subset of BRIDG)
+* CDMH Reference Database
+* Results Receipt and Ingestion
+* CDSC SDTM file format
 
 **Transformational Mapping:**
-     * CDMs-to-BRIDG mapping
-     * CDMH/BRIDG-to-SDTM mapping
-     * Controlled Terminologies
-     * RxNorm to NDC
+* CDMs-to-BRIDG mapping
+* CDMH/BRIDG-to-SDTM mapping
+* Controlled Terminologies
+* RxNorm to NDC
 
 ## Project Outline
 ### Step 1 Investigator builds query and forwards to data partners
@@ -63,7 +63,7 @@ The Clinical-Adapter project uses assets generated from the initial project CDMH
 2. Creation of a de-identified FHIR Research data warehouse.  A Bulk FHIR data request is run against the institution’s identified data warehouse pulling all data into a FHIR de-identified server (https://github.com/smart-on-fhir/fhir-bulk-data-docs/blob/master/export.md).  The bulk load or the FHIR data warehouse must be repeated on a regular basis (~ every night) in order to update the information.
 3. The de-identified result set is encrypted and transmitted using the FHIR Bulk Data Export standard or analogous approach such as sFTP, etc.  See: https://www.hl7.org/documentcenter/public_temp_55017B08-1C23-BA17-0C6E8EAF09AE3EF0/calendarofevents/himss/2018/HL7%20FHIR%20Bulk%20Data%20API.pdf
 
-### Step 3 De-identified FHIR Server (Institutional Appliance)
+### Step 3 Build De-identification FHIR Server (Institutional Appliance)
 1. Create FHIR Server: The FHIR Server is an an appliance that sits behind the data partners fire wall.  
 2. De-identified Service of Identified Clinical Data Warehouse:  The De-identification Process needs to be built to populate the a HIPPA / Safe Harbor compliant de-identification server.
 **Note de-identification resources**
@@ -71,18 +71,18 @@ MITRE MIST (MITRE Identity Scrubber Toolkit) created a de-identification process
 3. The FHIR Server - is populated using HL7 FHIR Bulk.  Must confirm that institutional EMR support FHIR Search API (http://www.hl7.org/fhir/search.html) and/or the FHIR Bulk Data API (https://github.com/smart-on-fhir/fhir-bulk-data-docs).
 Note initial pull will be limited to ONC US core data sets 
  
-###  Step 4 FHIR Result Export Formats: CDISC SDTM, FHIR, CSV
+###  Step 4 Create Result Export Formats: CDISC SDTM, FHIR, CSV
 1. CDISC SDTM: Mapping of FHIR Query Results to BRIDG/CDMH for FDA
      * BRIDG-to-FHIR mappings were created for the first phase of the CDMH project and should be used to inform the FHIR to BRIDG mapping.
 2. CSV/FHIR Export for Investigators
      * CSV/FHIR format export is a general export format more that can imported into common tools like excel or SAS or R for further analysis
 
-###  Step 4 Common Data Model to FHIR Adapter 
+###  Step 4 Build Common Data Model to FHIR Adapter 
 Common data model providers represent a very large investment by the federal government.  In addition, they have established networks and strong relationships to large data partners.  Forging alliances with the CDM providers, while at the same time helping them transition to newer technologies, would be a good use of resources.  
 1. Build a CDM-specific ‘adapters’ The Adapter pulls data from the original CDM into a the de-identified FHIR Server. The advantages for the CDM partners are that it lowers their own multiple query creation burden because now their propriety models can be accessed through a single FHIR API call.  In addition, for institution that do not have a de-identified FHIR server their support of one of the existing CDMs can be leveraged.  
 2. FHIR Query:  Once data from the CDMs is pulled into the FHIR server the FHIR query can be run against it
 
-###  Step 5 Local Institution Manager / Agent 
+###  Step 5 Distribute Local Institution Manager / Agent 
 1. The “Agent” is a local tool that resides on the institution’s FHIR server and is needed because each institution will want dashboard where they control the local processing of federated data calls.  
 2. The “Agent” also contains local business rule, ETL functionality included access to the FHIR Terminology Server. 
 
