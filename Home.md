@@ -1,4 +1,4 @@
-## Title: 
+![FHIR to FDA](https://ibb.co/S3HsKtV)## Title: 
 **Pluri-Potent FHIR Common Data Model (Clinical Adapter)**
 
 ### Proposal: 
@@ -10,6 +10,7 @@ Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resour
 2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
 3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
 
+![ddd](https://ibb.co/S3HsKtV)
 ## Proposed Data Flow:  
 EHR > De-identification > ETL to FHIR > FHIR to BRIDG > ETL to SDTM > FDA Submission
 
