@@ -52,13 +52,13 @@ The Clinical-Adapter project uses assets generated from the initial project CDMH
 * RxNorm to NDC
 
 ## Project Outline
-### Step 1 Investigator builds query and forwards to data partners
+### Step 1 Create CQL Query Builder: Investigator builds query and forwards to data partners
 1. Investigator uses FHIR Query Builder to define the query
 2. Query Translator transforms the query into a FHIR resource calls
 3. Provide query to data partner(s) by placing it in a folder using the appropriate secure protocol (e.g., TLS, sFTP) 
 4. Authentication/Authorization to all tools will be based on NCATS federated Services
 
-### Step 2 Local Institution/Data Partners processes FHIR Query
+### Step 2 Process FHIR Query: Local Institution/Data partners processes FHIR query
 1. The local institution processes the FHIR query via one of the following options;
 2. Creation of a de-identified FHIR Research data warehouse.  A Bulk FHIR data request is run against the institution’s identified data warehouse pulling all data into a FHIR de-identified server (https://github.com/smart-on-fhir/fhir-bulk-data-docs/blob/master/export.md).  The bulk load or the FHIR data warehouse must be repeated on a regular basis (~ every night) in order to update the information.
 3. The de-identified result set is encrypted and transmitted using the FHIR Bulk Data Export standard or analogous approach such as sFTP, etc.  See: https://www.hl7.org/documentcenter/public_temp_55017B08-1C23-BA17-0C6E8EAF09AE3EF0/calendarofevents/himss/2018/HL7%20FHIR%20Bulk%20Data%20API.pdf
