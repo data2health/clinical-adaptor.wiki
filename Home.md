@@ -37,27 +37,26 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 ## Phase I: Common Data Model Harmonization (CDMH) Project
 The Clinical-Adapter project uses assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
-Architecture Design and Software development: 
-*	Query Builder 
-*	Query Transformer - single query to 4 CDM specific queries
-*	CDMH Database (Based on a subset of BRIDG)
-*	CDMH Reference Database
-*	Results Receipt and Ingestion
-*	CDSC SDTM file format
+**Architecture Design and Software development:** 
+     * Query Builder 
+     * Query Transformer - single query to 4 CDM specific queries
+     * CDMH Database (Based on a subset of BRIDG)
+     * CDMH Reference Database
+     * Results Receipt and Ingestion
+     * CDSC SDTM file format
 
 **Transformational Mapping:**
-*	CDMs-to-BRIDG mapping
-*	CDMH/BRIDG-to-SDTM mapping
-*	Controlled Terminologies
-*	RxNorm to NDC
-
+     * CDMs-to-BRIDG mapping
+     * CDMH/BRIDG-to-SDTM mapping
+     * Controlled Terminologies
+     * RxNorm to NDC
 
 ## Project Outline
 ### Step 1 Investigator builds query and forwards to data partners
-1.	Investigator uses FHIR Query Builder to define the query
-2.	Query Translator transforms the query into a FHIR resource calls
-3.	Provide query to data partner(s) by placing it in a folder using the appropriate secure protocol (e.g., TLS, sFTP) 
-4.	Authentication/Authorization to all tools will be based on NCATS federated Services
+1. Investigator uses FHIR Query Builder to define the query
+2. Query Translator transforms the query into a FHIR resource calls
+3. Provide query to data partner(s) by placing it in a folder using the appropriate secure protocol (e.g., TLS, sFTP) 
+4. Authentication/Authorization to all tools will be based on NCATS federated Services
 
 ### Step 2 Local Institution/Data Partners processes FHIR Query
 1. The local institution processes the FHIR query via one of the following options;
@@ -85,8 +84,9 @@ Common data model providers represent a very large investment by the federal gov
 
 ###  Step 5 Local Institution Manager / Agent 
 1. The “Agent” is a local tool that resides on the institution’s FHIR server and is needed because each institution will want dashboard where they control the local processing of federated data calls.  
-2. The “Agent” also contains local business rule,  ETL functionality included access to the FHIR Terminology Server
-1.	Proposed Agent Functionality (still in the planning phase.)  
+2. The “Agent” also contains local business rule, ETL functionality included access to the FHIR Terminology Server. 
+
+### Proposed Agent Functionality (still in the planning phase.)  
 •	Local Institution Dashboard to manage query’s and outbound data
 •	Local ETL for institution specific data values
 •	Exe. For creation of FHIR server and de-identification process
@@ -97,10 +97,13 @@ Common data model providers represent a very large investment by the federal gov
 2.	Argonaut Project http://argonautwiki.hl7.org/index.php?title=Main_Page
 3.	Smart on FHIR:  https://smarthealthit.org/
 
-###  Other HlL7 Projects
-•	Touchstone NLP project: https://www.healthit.gov/techlab/ipg/node/4/submission/156
-•	Clinical Decision support and CDS hooks: https://cds-hooks.org/quickstart/
-•	Terminology Services: https://www.hl7.org/fhir/terminology-service.html
+###  Other HL7 Projects
+Touchstone NLP project: 
+https://www.healthit.gov/techlab/ipg/node/4/submission/156
+Clinical Decision support and CDS hooks: 
+https://cds-hooks.org/quickstart/
+Terminology Services: 
+https://www.hl7.org/fhir/terminology-service.html
 
 ###  CQL Resources
 https://github.com/DBCG/cql_runner
@@ -113,18 +116,21 @@ https://ecqi.healthit.gov/cql-clinical-quality-language#quicktabs-tabs_cql3
 
 ###  CQL Specification: 
 https://cql.hl7.org/
-Github links: 
+
+###  Github links: 
 https://github.com/cqframework/cql-execution
 https://github.com/dbcg/cql_engine
 https://github.com/DBCG/cqf-ruler
 https://github.com/cqframework/healthedecisions
 https://github.com/DBCG/cql_runner
-eCQI Resource Center: http://ecqi.healthit.gov/cql
+
+###  eCQI Resource Center: 
+http://ecqi.healthit.gov/cql
 
 ###  CQL Formatting and Usage Wiki: 
 https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki/wiki
 
-###  FHIR-based examples, there are
+###  FHIR-based examples
 HEDIS Measures: https://github.com/cqframework/hedis-ig
 CMS Measures: https://github.com/cqframework/cqf-measures
 Opioid Decision Support: https://github.com/cqframework/opioid-cds
