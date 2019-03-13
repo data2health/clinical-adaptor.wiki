@@ -15,24 +15,10 @@ Use the FHIR Resource model to enhance the reuse of Real-World Data (RWD):
 *	CDC: Surveillance Data to monitor cases of communicable diseases
 *	NIH: Investigative resource for scientific discovery and further analysis
 
-
-
-* 1. FDA: Direct submission of RWD as an STDM data submission
-* 2. CDC: Surveillance Data to monitor cases of communicable diseases
-* 3. NIH: Investigative Resource for Scientific Discovery
-
-
-1. Query Translator creates a universal “FHIR Query” based on the query built on the CDMH database
-2. Institution runs FHIR query against de-identified FHIR data warehouse. (line from FHIR query to De-identified FHIR Server API)
-3. FHIR to CDMH/BRDG Transformation
-4. Optional: CDM exposure to FHIR Query Plug-In
-5. Optional: Business Intelligence for end users 
-6. Optional: FHIR Terminology Service used for multiple purposes including query builder, CDM Plug-In
-7. Agent local administration of inbound and outbound and local ETL process (not shown below)
-
+![sss](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
 
 ### Objective: 
-Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified patient clinical data from EHR/EMR for secondary uses.
+**Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified real-world data from EHR/EMR for secondary uses.
 1.	Reduce loss of data integrity and granularity (see FHIR vs CDM image),
 2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
 3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
@@ -108,7 +94,7 @@ Functional Proposal Summary – Red lines = Proposed Functionality (Grey Complet
 6. Optional: FHIR Terminology Service used for multiple purposes including query builder, CDM Plug-In
 7. Agent local administration of inbound and outbound and local ETL process (not shown below)
  
-![sss](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
+
 ## Project Outline
 ### Step 1 Investigator builds query and forwards to data partners
 1.	Investigator uses CDMH Query Builder to define the query (available for use)
