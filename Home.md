@@ -64,7 +64,7 @@ Architecture Design and Software development:
 2. Creation of a de-identified FHIR Research data warehouse.  A Bulk FHIR data request is run against the institution’s identified data warehouse pulling all data into a FHIR de-identified server (https://github.com/smart-on-fhir/fhir-bulk-data-docs/blob/master/export.md).  The bulk load or the FHIR data warehouse must be repeated on a regular basis (~ every night) in order to update the information.
 3. The de-identified result set is encrypted and transmitted using the FHIR Bulk Data Export standard or analogous approach such as sFTP, etc.  See: https://www.hl7.org/documentcenter/public_temp_55017B08-1C23-BA17-0C6E8EAF09AE3EF0/calendarofevents/himss/2018/HL7%20FHIR%20Bulk%20Data%20API.pdf
 
-Step 3
+### Step 3 De-identified FHIR Server (Institutional Appliance)
 1. Create FHIR Server: The FHIR Server is an an appliance that sits behind the data partners fire wall.  
 2. De-identified Service of Identified Clinical Data Warehouse:  The De-identification Process needs to be built to populate the a HIPPA / Safe Harbor compliant de-identification server.
 **Note de-identification resources**
@@ -72,52 +72,25 @@ MITRE MIST (MITRE Identity Scrubber Toolkit) created a de-identification process
 3. The FHIR Server - is populated using HL7 FHIR Bulk.  Must confirm that institutional EMR support FHIR Search API (http://www.hl7.org/fhir/search.html) and/or the FHIR Bulk Data API (https://github.com/smart-on-fhir/fhir-bulk-data-docs).
 Note initial pull will be limited to ONC US core data sets 
  
-###  Step 3 FHIR Result Exports:  BRIDG/CDMH and CSV 
-1.	Mapping of FHIR Query Results to BRIDG/CDMH for FDA
-Note: BRIDG-to-FHIR mappings were created for the first phase of the CDMH project and should be used to inform the FHIR to BRIDG mapping.
-2.	CSV/FHIR Export for Investors
-a.	CSV/FHIR format export is a general export format more that can imported into common tools like excel or SAS or R for further analysis
+###  Step 4 FHIR Result Export Formats: CDISC SDTM, FHIR, CSV
+1. CDISC SDTM: Mapping of FHIR Query Results to BRIDG/CDMH for FDA
+     - BRIDG-to-FHIR mappings were created for the first phase of the CDMH project and should be used to inform the FHIR to BRIDG mapping.
+2. CSV/FHIR Export for Investigators
+     - CSV/FHIR format export is a general export format more that can imported into common tools like excel or SAS or R for further analysis
 
+###  Step 4 Common Data Model to FHIR Adapter 
+Common data model providers represent a very large investment by the federal government.  In addition, they have established networks and strong relationships to large data partners.  Forging alliances with the CDM providers, while at the same time helping them transition to newer technologies, would be a good use of resources.  
+1. Build a CDM-specific ‘adapters’ The Adapter pulls data from the original CDM into a the de-identified FHIR Server. The advantages for the CDM partners are that it lowers their own multiple query creation burden because now their propriety models can be accessed through a single FHIR API call.  In addition, for institution that do not have a de-identified FHIR server their support of one of the existing CDMs can be leveraged.  
+2. FHIR Query:  Once data from the CDMs is pulled into the FHIR server the FHIR query can be run against it
 
- 
-
- 
-
-###  Step 4 Common Data Model to FHIR Adapter (Optional Proposal) 
-Common data model providers represent a very large investment by the federal government.  In addition, they have established networks and strong relationships to large data partners.  Forging alliances with the CDM providers, while at the same time helping them transition to newer technologies, would be a good use of resources.  My ask is can we build a CDM-specific ‘adapter’ that exposes CDM data to a FHIR query.  The Adapter pulls data from the original CDM into a FHIR representation of the specific model. The advantages for the CDM partners are that it lowers their own multiple query creation burden because now their propriety models can be accessed through a single FHIR API call.  In addition, for institution that do not have a de-identified FHIR server their support of one of the existing CDMs can be leveraged.  
-
-Note though the FHIR API will be capable of being run against an existing CDM, the CDM results will be limited by the existing data models structure
-
-
- 
-
-###  Step 5 Local Institutional Agent 
-•	The “Agent” is a local tool that resides on the institution’s server and is needed because each institution will want dashboard where they control the local processing of federated data calls.  In addition, there is a need to distribute local ETL functionality as well as local business rules to insure the FHIR server’s distribution and functionality.
-1.	Proposed Agent Functionality (still in the planning phase.) [Adeptia?].  
+###  Step 5 Local Institution Manager / Agent 
+1. The “Agent” is a local tool that resides on the institution’s FHIR server and is needed because each institution will want dashboard where they control the local processing of federated data calls.  
+2. The “Agent” also contains local business rule,  ETL functionality included access to the FHIR Terminology Server
+1.	Proposed Agent Functionality (still in the planning phase.)  
 •	Local Institution Dashboard to manage query’s and outbound data
 •	Local ETL for institution specific data values
 •	Exe. For creation of FHIR server and de-identification process
 •	Business Rules for data access 
- 
-
-### Step 6 Results are sent from local institution directly to FDA Gateway via SDTM
-1.	Re-Test existing generation of SDTM file for FDA Enterprise Gateway submission. Retesting is needed because the data is now being converted from FHIR to CDMH (BRDIG) which could have impacted previous work (FDA?)
-2.	Palantir business intelligence and reporting platform deployment. Palantir platform, ‘Foundry’ brings word class business intelligence to the data derived from the query results.  As part of Phase II, the resulting data sets derived from the FHIR queries will go to the FDA Enterprise Gateway and be ingested by Palantir, where users will have access to the tools and analytics contained in the Foundry. (Palantir)
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
 
 Appendix HL7 relevant projects
 1.	Synthetic Data Sets/ FHIR servers: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
