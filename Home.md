@@ -3,17 +3,16 @@
 
 ### Proposal: 
 Use the FHIR Resource model to enhance the reuse of Real-World Data (RWD):
-1.	Query Portal:  Universal Query Builder can create a query that can run against all common data models.
-a.	Query builder is based on HL7 CQL engine to create a “FHIR Query” 
+1.	Query Portal:  Universal Query Builder can create a query that can run against all common data models. The query builder is based on HL7 CQL engine and used to create a “FHIR Query” 
 2.	Query Management tool packages “FHIR query” and is security transported to data partners
-3.	Deidentified FHIR Server Appliance is created behind the data partners fire wall
+3.	De-identified FHIR Server Appliance is created behind the data partners fire wall
 4.	“FHIR Query” is run against institutional research data warehouse
-a.	Deidentified FHIR Server Appliance 
-b.	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
+* a.	Deidentified FHIR Server Appliance 
+* b.	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
 5.	“FHIR Query” results are securely transported to the aggregation server
 6.	Aggregated query results exported in multiple formats for different use cases
-a.	FDA: FHIR to BRIDG for submission of regulated trial data
-b.	CDC / NIH: CSV and FHIR Export for further analysis
+* a.	FDA: FHIR to BRIDG for submission of regulated trial data
+* b.	CDC / NIH: CSV and FHIR Export for further analysis
 
 
 * 1. FDA: Direct submission of RWD as an STDM data submission
