@@ -11,11 +11,11 @@ Use the FHIR Resource model to enhance the reuse of Real-World Data (RWD):
 *	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
 5.	“FHIR Query” results are securely transported to the aggregation server
 6.	Aggregated query results exported in multiple formats for different use cases
-::* 	FDA: Direct submission of RWD as an STDM data submission
-::*	CDC: Surveillance Data to monitor cases of communicable diseases
-::*	NIH: Investigative resource for scientific discovery and further analysis
+:: 	FDA: Direct submission of RWD as an STDM data submission
+::	CDC: Surveillance Data to monitor cases of communicable diseases
+::	NIH: Investigative resource for scientific discovery and further analysis
 
-![sss](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
+![Clinical Adapter Overview](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
 
 ### Objective: 
 Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified real-world data from EHR/EMR for secondary uses.
@@ -23,7 +23,7 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
 3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
 
-
+![CDM-Vs-FHIR](https://i.ibb.co/D7hQ9Fx/CDM-Vs-FHIR.jpg)
 
 ## Workflow:  
 •	Investigator(s) will use existing CDMH tools to build queries. 
