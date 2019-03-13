@@ -132,7 +132,10 @@ http://ecqi.healthit.gov/cql
 https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki/wiki
 
 ###  FHIR-based examples
-HEDIS Measures: https://github.com/cqframework/hedis-ig
-CMS Measures: https://github.com/cqframework/cqf-measures
-Opioid Decision Support: https://github.com/cqframework/opioid-cds
+HEDIS Measures: 
+https://github.com/cqframework/hedis-ig
+CMS Measures: 
+https://github.com/cqframework/cqf-measures
+Opioid Decision Support: 
+https://github.com/cqframework/opioid-cds
 
