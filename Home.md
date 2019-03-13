@@ -28,13 +28,11 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 ![CDM-Vs-FHIR](https://i.ibb.co/D7hQ9Fx/CDM-Vs-FHIR.jpg)
 
 ## Workflow:  
-•	Investigator(s) will use existing CDMH tools to build queries.
- 
-•	Queries will be transformed into a corresponding set of FHIR Queries (API calls)
-
-•	The FHIR queries will be securely distributed to data partners, who will execute the search against the institutions de-identified FHIR-enabled server.  
-
-•	The results (de-identified) will be securely distributed back to CDMH and transformed into an SDTM file for FDA submission and / or a CDM of the users choosing.
+Investigator(s) will use existing CDMH tools to build queries.
+Queries will be transformed into a corresponding set of FHIR Queries (API calls)
+The FHIR queries will be securely distributed to data partners, who will execute the search against the institutions de-identified FHIR-enabled server.  
+The results (de-identified) will be securely transported back a FHIR Results Staging Server. 
+Results can be exported in multiple formats for different use cases
 
 ## Phase I: Common Data Model Harmonization (CDMH) Project
 The Clinical-Adapter project uses assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
