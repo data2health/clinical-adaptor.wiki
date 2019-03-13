@@ -2,15 +2,18 @@
 **Pluri-Potent FHIR Common Data Model (Clinical Adapter)**
 
 ### Proposal: 
-Use the FHIR Resource model to enhance the existing CDMH infrastructure for the collection of Real World Data (RWD) from EHR for line level STDM data submission to **FDA**
+Use the FHIR Resource model to enhance for the collection of Real World Data (RWD) for secondary uses like:
+
+1. FDA: Direct submission of RWD as an STDM data submission
+2. CDC: Surveillance Data to monitor cases of communicable diseases
+3. NIH: Investigative Resource for Scientific Discovery
 
 ### Objective: 
-Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified patient clinical data from EHR/EMR to the FDA in support of FDA's 21st Century Cures for RWD initiative.
+Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified patient clinical data from EHR/EMR for secondary use by agencies like the FDA/CDC/NIH
 1.	Reduce loss of data integrity and granularity (see FHIR vs CDM image),
 2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
 3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
 
-![sss](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
 
 ## Proposed Data Flow:  
 EHR > De-identification > ETL to FHIR > FHIR to BRIDG > ETL to SDTM > FDA Submission
@@ -80,7 +83,7 @@ Functional Proposal Summary – Red lines = Proposed Functionality (Grey Complet
 6. Optional: FHIR Terminology Service used for multiple purposes including query builder, CDM Plug-In
 7. Agent local administration of inbound and outbound and local ETL process (not shown below)
  
- 
+![sss](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
 ## Project Outline
 ### Step 1 Investigator builds query and forwards to data partners
 1.	Investigator uses CDMH Query Builder to define the query (available for use)
