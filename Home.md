@@ -28,30 +28,31 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 ![CDM-Vs-FHIR](https://i.ibb.co/D7hQ9Fx/CDM-Vs-FHIR.jpg)
 
 ## Workflow:  
-•	Investigator(s) will use existing CDMH tools to build queries. 
-•	Queries will be transformed into a corresponding set of FHIR Queries (API calls).
+•	Investigator(s) will use existing CDMH tools to build queries.
+ 
+•	Queries will be transformed into a corresponding set of FHIR Queries (API calls)
+
 •	The FHIR queries will be securely distributed to data partners, who will execute the search against the institutions de-identified FHIR-enabled server.  
+
 •	The results (de-identified) will be securely distributed back to CDMH and transformed into an SDTM file for FDA submission and / or a CDM of the users choosing.
 
-## Phase I: Common Data Model Harmonization (CDMH)Project
-This project is using assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
+## Phase I: Common Data Model Harmonization (CDMH) Project
+The Clinical-Adapter project uses assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
 Architecture Design and Software development: 
-•	Query Builder 
-•	Query Transformer - single query to 4 CDM specific queries
-•	CDMH Database (Based on a subset of BRIDG)
-•	CDMH Reference Database
-•	Results Receipt and Ingestion
-•	CDSC SDTM file format
+*	Query Builder 
+*	Query Transformer - single query to 4 CDM specific queries
+*	CDMH Database (Based on a subset of BRIDG)
+*	CDMH Reference Database
+*	Results Receipt and Ingestion
+*	CDSC SDTM file format
 
 **Transformational Mapping:**
-* •	CDMs-to-BRIDG mapping
-* •	CDMH/BRIDG-to-SDTM mapping
-* •	Controlled Terminologies
-* •	RxNorm to NDC
+*	CDMs-to-BRIDG mapping
+*	CDMH/BRIDG-to-SDTM mapping
+*	Controlled Terminologies
+*	RxNorm to NDC
 
-:::jjjj
- 
 ## Phase II: Pluri-Potent FHIR Common Data Model
 Functional Proposal Summary – Red lines = Proposed Functionality (Grey Completed)
 1. Query Translator creates a universal “FHIR Query” based on the query built on the CDMH database
