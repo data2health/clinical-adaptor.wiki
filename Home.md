@@ -77,22 +77,23 @@ Note initial pull will be limited to ONC US core data sets
 2. CSV/FHIR Export for Investigators
      * CSV/FHIR format export is a general export format more that can imported into common tools like excel or SAS or R for further analysis
 
-###  Step 4 Build Common Data Model to FHIR Adapter 
+###  Step 5 Build Common Data Model to FHIR Adapter 
 Common data model providers represent a very large investment by the federal government.  In addition, they have established networks and strong relationships to large data partners.  Forging alliances with the CDM providers, while at the same time helping them transition to newer technologies, would be a good use of resources.  
 1. Build a CDM-specific ‘adapters’ The Adapter pulls data from the original CDM into a the de-identified FHIR Server. The advantages for the CDM partners are that it lowers their own multiple query creation burden because now their propriety models can be accessed through a single FHIR API call.  In addition, for institution that do not have a de-identified FHIR server their support of one of the existing CDMs can be leveraged.  
 2. FHIR Query:  Once data from the CDMs is pulled into the FHIR server the FHIR query can be run against it
 
-###  Step 5 Distribute Local Institution Manager / Agent 
+###  Step 6 Distribute Local Institution Manager / Agent 
 1. The “Agent” is a local tool that resides on the institution’s FHIR server and is needed because each institution will want dashboard where they control the local processing of federated data calls.  
 2. The “Agent” also contains local business rule, ETL functionality included access to the FHIR Terminology Server. 
 
-### Proposed Agent Functionality (still in the planning phase.)  
+**Proposed Agent Functionality (still in the planning phase.)**  
 •	Local Institution Dashboard to manage query’s and outbound data
 •	Local ETL for institution specific data values
 •	Exe. For creation of FHIR server and de-identification process
 •	Business Rules for data access 
 
-###  Appendix HL7 relevant projects
+###  Appendix 
+###  HL7 relevant projects
 1.	Synthetic Data Sets/ FHIR servers: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
 2.	Argonaut Project http://argonautwiki.hl7.org/index.php?title=Main_Page
 3.	Smart on FHIR:  https://smarthealthit.org/
