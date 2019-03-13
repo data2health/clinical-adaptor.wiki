@@ -6,14 +6,16 @@ Use the FHIR Resource model to enhance the reuse of Real-World Data (RWD):
 1.	Query Portal:  Universal Query Builder can create a query that can run against all common data models. The query builder creates a “FHIR Query “ using HL7 CQL engine. 
 2.	Query Management tool packages “FHIR query” and is security transported to data partners
 3.	Deidentified FHIR Server Appliance is created behind the data partners fire wall
+*	Clinical Data Warehouse is de-identified prior to being placed on the FHIR Server
+*	FHIR Server pulls de-identified form clinical data warehouse using HL7’s FHIR Bulk 
 4.	“FHIR Query” is run against institutional research data warehouse
-*	Deidentified FHIR Server Appliance 
+*	De-identified FHIR Server Appliance 
 *	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
 5.	“FHIR Query” results are securely transported to the aggregation server
 6.	Aggregated query results exported in multiple formats for different use cases
-:: 	FDA: Direct submission of RWD as an STDM data submission
-::	CDC: Surveillance Data to monitor cases of communicable diseases
-::	NIH: Investigative resource for scientific discovery and further analysis
+* 	FDA: Direct submission of RWD as an STDM data submission
+*	CDC: Surveillance Data to monitor cases of communicable diseases
+*	NIH: Investigative resource for scientific discovery and further analysis
 
 ![Clinical Adapter Overview](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
 
@@ -31,38 +33,16 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 •	The FHIR queries will be securely distributed to data partners, who will execute the search against the institutions de-identified FHIR-enabled server.  
 •	The results (de-identified) will be securely distributed back to CDMH and transformed into an SDTM file for FDA submission and / or a CDM of the users choosing.
 
-## Gaps - Summary: 
-1.	Modify Query Builder to produce a FHIR query (API call) (NCATS/Adeptia?)
-2.	Data Use Agreements with data partners (CD2H)
-3.	De-identification for institutional clinical data warehouse (TBD MITRE MIST)
-4.	HL7’s Bulk FHIR call from de-identified clinical data warehouse (TBD JHU/NCATS?)
-5.	FHIR to BRIDG mapping (BRIDG to FHIR mappings are complete) (TBD?)
-6.	Retest FDA Gateway Data Validation - File transformation in order to successfully submit non-study data (CDISC SDTM) (FDA?)
-7.	Implement Palantir Business Intelligence for Data Results -Data received at the FDA will be imported into Palantir Business Intelligence software for further analysis and insight
-FHIR Extraction Advantages
-1.	Reduces loss of data both granularity and integrity
-2.	Decrease complexity of cross data model and data base translation
-3.	Uses HL7 and ISO data standards
+## Phase I: Common Data Model Harmonization (CDMH)Project
+This project is using assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
- 
-Figure 1: FHIR Extraction allows more comprehensive data pull that from CDMs
-
-## Phase I: CDMH Project (Completed)
-The initial project called CDMH, focused on data harmonization of the four Common Data Models. Four outbound queries were generated from each CDMH query; one for each common data model.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
-
-Figure 2: CDMH Project
-CDMH Project focused on data transformation from and to the 4 CDMs
-
-### Phase I: CDMH Project Assets Created and available
-
-**Architecture Design and Software development:**
-* •	Architectural Approach
-* •	Query Builder 
-* •	Query Transformer (When complete will transform a CDMH query to the 4 CDMs)
-* •	CDMH Database (Based on a subset of BRIDG)
-* •	CDMH Reference Database
-* •	Results Receipt and Ingestion
-* •	SDTM export
+Architecture Design and Software development: 
+•	Query Builder 
+•	Query Transformer - single query to 4 CDM specific queries
+•	CDMH Database (Based on a subset of BRIDG)
+•	CDMH Reference Database
+•	Results Receipt and Ingestion
+•	CDSC SDTM file format
 
 **Transformational Mapping:**
 * •	CDMs-to-BRIDG mapping
@@ -70,10 +50,7 @@ CDMH Project focused on data transformation from and to the 4 CDMs
 * •	Controlled Terminologies
 * •	RxNorm to NDC
 
-**PCOR Research Community Support:**
-* •	Registration of cross-mappings to NCI Enterprise Vocabulary Service (EVS)
-* •	BRIDG updated with CDMH Data Elements 
-* •	Education and Data Governance
+:::jjjj
  
 ## Phase II: Pluri-Potent FHIR Common Data Model
 Functional Proposal Summary – Red lines = Proposed Functionality (Grey Completed)
