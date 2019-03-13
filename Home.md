@@ -2,14 +2,14 @@
 **Pluri-Potent FHIR Common Data Model (Clinical Adapter)**
 
 ### Proposal: 
-Use the FHIR Resource model to enhance for the collection of Real World Data (RWD) for secondary uses like:
+Use the FHIR Resource model to enhance for the collection of Real World Data (RWD) for secondary uses:
 
 1. FDA: Direct submission of RWD as an STDM data submission
 2. CDC: Surveillance Data to monitor cases of communicable diseases
 3. NIH: Investigative Resource for Scientific Discovery
 
 ### Objective: 
-Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified patient clinical data from EHR/EMR for secondary use by agencies like the FDA/CDC/NIH
+Extend Phase I CDMH project to develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified patient clinical data from EHR/EMR for secondary uses.
 1.	Reduce loss of data integrity and granularity (see FHIR vs CDM image),
 2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
 3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
