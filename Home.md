@@ -7,13 +7,13 @@ Use the FHIR Resource model to enhance the reuse of Real-World Data (RWD):
 2.	Query Management tool packages “FHIR query” and is security transported to data partners
 3.	Deidentified FHIR Server Appliance is created behind the data partners fire wall
 4.	“FHIR Query” is run against institutional research data warehouse
-a.	Deidentified FHIR Server Appliance 
-b.	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
+*	Deidentified FHIR Server Appliance 
+*	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
 5.	“FHIR Query” results are securely transported to the aggregation server
 6.	Aggregated query results exported in multiple formats for different use cases
-a.	FDA: Direct submission of RWD as an STDM data submission
-b.	CDC: Surveillance Data to monitor cases of communicable diseases
-c.	NIH: Investigative resource for scientific discovery and further analysis
+* 	FDA: Direct submission of RWD as an STDM data submission
+*	CDC: Surveillance Data to monitor cases of communicable diseases
+*	NIH: Investigative resource for scientific discovery and further analysis
 
 
 
