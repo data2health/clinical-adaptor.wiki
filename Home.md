@@ -6,33 +6,33 @@ Use the FHIR Resource model to enhance the reuse of Real-World Data (RWD):
 1.	Query Portal:  Universal Query Builder can create a query that can run against all common data models. The query builder creates a “FHIR Query “ using HL7 CQL engine. 
 2.	Query Management tool packages “FHIR query” and is security transported to data partners
 3.	Deidentified FHIR Server Appliance is created behind the data partners fire wall
-*	Clinical Data Warehouse is de-identified prior to being placed on the FHIR Server
-*	FHIR Server pulls de-identified form clinical data warehouse using HL7’s FHIR Bulk 
+     * Clinical Data Warehouse is de-identified prior to being placed on the FHIR Server
+     * FHIR Server pulls de-identified form clinical data warehouse using HL7’s FHIR Bulk 
 4.	“FHIR Query” is run against institutional research data warehouse
-*	De-identified FHIR Server Appliance 
-*	CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
+     * De-identified FHIR Server Appliance 
+     * CDM (PCORI, OMOP, ACT/i2b2, Sentinel)
 5.	“FHIR Query” results are securely transported to the aggregation server
 6.	Aggregated query results exported in multiple formats for different use cases
-* 	FDA: Direct submission of RWD as an STDM data submission
-*	CDC: Surveillance Data to monitor cases of communicable diseases
-*	NIH: Investigative resource for scientific discovery and further analysis
+     * FDA: Direct submission of RWD as an STDM data submission
+     * CDC: Surveillance Data to monitor cases of communicable diseases
+     * NIH: Investigative resource for scientific discovery and further analysis
 
 ![Clinical Adapter Overview](https://i.ibb.co/LZBkCx9/EMR-to-FDA.jpg)
 
 ### Objective: 
 Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franca” of the data flow between de-identified real-world data from EHR/EMR for secondary uses.
-1.	Reduce loss of data integrity and granularity (see FHIR vs CDM image),
-2.	Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
-3.	Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
+1. Reduce loss of data integrity and granularity (see FHIR vs CDM image),
+2. Decrease complexity and eliminate need to build separate queries for each data model and proprietary database for all existing common data models (CDMS)
+3. Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
 
 ![CDM-Vs-FHIR](https://i.ibb.co/D7hQ9Fx/CDM-Vs-FHIR.jpg)
 
 ## Workflow:  
-* Investigator(s) will use existing CDMH tools to build queries.
-* Queries will be transformed into a corresponding set of FHIR Queries (API calls)
-* The FHIR queries will be securely distributed to data partners, who will execute the search against the institutions de-identified FHIR-enabled server.  
-* The results (de-identified) will be securely transported back a FHIR Results Staging Server. 
-* Results can be exported in multiple formats for different use cases
+1. Investigator(s) will use existing CDMH tools to build queries.
+2. Queries will be transformed into a corresponding set of FHIR Queries (API calls)
+3. The FHIR queries will be securely distributed to data partners, who will execute the search against the institutions de-identified FHIR-enabled server.  
+4. The results (de-identified) will be securely transported back a FHIR Results Staging Server. 
+5. Results can be exported in multiple formats for different use cases
 
 ## Phase I: Common Data Model Harmonization (CDMH) Project
 The Clinical-Adapter project uses assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
@@ -74,9 +74,9 @@ Note initial pull will be limited to ONC US core data sets
  
 ###  Step 4 FHIR Result Export Formats: CDISC SDTM, FHIR, CSV
 1. CDISC SDTM: Mapping of FHIR Query Results to BRIDG/CDMH for FDA
-     - BRIDG-to-FHIR mappings were created for the first phase of the CDMH project and should be used to inform the FHIR to BRIDG mapping.
+     * BRIDG-to-FHIR mappings were created for the first phase of the CDMH project and should be used to inform the FHIR to BRIDG mapping.
 2. CSV/FHIR Export for Investigators
-     - CSV/FHIR format export is a general export format more that can imported into common tools like excel or SAS or R for further analysis
+     * CSV/FHIR format export is a general export format more that can imported into common tools like excel or SAS or R for further analysis
 
 ###  Step 4 Common Data Model to FHIR Adapter 
 Common data model providers represent a very large investment by the federal government.  In addition, they have established networks and strong relationships to large data partners.  Forging alliances with the CDM providers, while at the same time helping them transition to newer technologies, would be a good use of resources.  
@@ -92,12 +92,40 @@ Common data model providers represent a very large investment by the federal gov
 •	Exe. For creation of FHIR server and de-identification process
 •	Business Rules for data access 
 
-Appendix HL7 relevant projects
+###  Appendix HL7 relevant projects
 1.	Synthetic Data Sets/ FHIR servers: http://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing
 2.	Argonaut Project http://argonautwiki.hl7.org/index.php?title=Main_Page
 3.	Smart on FHIR:  https://smarthealthit.org/
 
-Other HlL7 Projects
+###  Other HlL7 Projects
 •	Touchstone NLP project: https://www.healthit.gov/techlab/ipg/node/4/submission/156
 •	Clinical Decision support and CDS hooks: https://cds-hooks.org/quickstart/
 •	Terminology Services: https://www.hl7.org/fhir/terminology-service.html
+
+###  CQL Resources
+https://github.com/DBCG/cql_runner
+https://cql.hl7.org/
+https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki/wiki
+“Cooking with CQL” on GitHub:
+https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki/tree/master/Source/Cooking%20With%20CQL
+Educational presentations for CQL:
+https://ecqi.healthit.gov/cql-clinical-quality-language#quicktabs-tabs_cql3
+
+###  CQL Specification: 
+https://cql.hl7.org/
+Github links: 
+https://github.com/cqframework/cql-execution
+https://github.com/dbcg/cql_engine
+https://github.com/DBCG/cqf-ruler
+https://github.com/cqframework/healthedecisions
+https://github.com/DBCG/cql_runner
+eCQI Resource Center: http://ecqi.healthit.gov/cql
+
+###  CQL Formatting and Usage Wiki: 
+https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki/wiki
+
+###  FHIR-based examples, there are
+HEDIS Measures: https://github.com/cqframework/hedis-ig
+CMS Measures: https://github.com/cqframework/cqf-measures
+Opioid Decision Support: https://github.com/cqframework/opioid-cds
+
