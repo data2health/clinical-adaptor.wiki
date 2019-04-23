@@ -36,6 +36,8 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 
 ![](https://github.com/data2health/clinical-adaptor/blob/master/Adapter%20Data%20Flow.png)
 
+
+
 ## Phase I: Common Data Model Harmonization (CDMH) Project
 The Clinical-Adapter project uses assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
