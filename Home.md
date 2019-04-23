@@ -36,6 +36,9 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 
 ![](https://github.com/data2health/clinical-adaptor/blob/master/Adapter%20Data%20Flow.png)
 
+Initial Adapter Agency Assignments
+![](https://github.com/data2health/clinical-adaptor/blob/master/Adapter%20Swim%20Lanes.png)
+
 
 
 ## Phase I: Common Data Model Harmonization (CDMH) Project
