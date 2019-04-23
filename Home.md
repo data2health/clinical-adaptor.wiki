@@ -26,7 +26,7 @@ Develop a prototype that uses the HL7 FHIR Resource model as the “Lingua Franc
 3. Reduce CDM data mapping curation and maintenance by implementing HL7 FHIR standards. 
 
 ![CDM-Vs-FHIR](https://i.ibb.co/D7hQ9Fx/CDM-Vs-FHIR.jpg)
-
+![](https://github.com/data2health/clinical-adaptor/blob/master/Adapter%20Data%20Flow.png)
 ## Workflow:  
 1. Investigator(s) will use existing CDMH tools to build queries.
 2. Queries will be transformed into a corresponding set of FHIR Queries (API calls)
