@@ -44,6 +44,7 @@ Initial Adapter Agency Assignments
 ## Phase I: Common Data Model Harmonization (CDMH) Project
 The Clinical-Adapter project uses assets generated from the initial project CDMH, funded by PCORITF. That project focused on data harmonization of the four Common Data Models (CDM) (PCORI, OMOP, ACT/i2b2, Sentinel). In that project four CDM specific outbound queries were generated from each CDMH query.   Inbound results from the four CDMs were transformed into a single harmonized model where aggregate results could be visualized and / or exported as CSV and CDISC SDTM files.
 
+## Phase I Deliverables
 **Architecture Design and Software development:** 
 * Query Builder 
 * Query Transformer - single query to 4 CDM specific queries
@@ -58,12 +59,19 @@ The Clinical-Adapter project uses assets generated from the initial project CDMH
 * Controlled Terminologies
 * RxNorm to NDC
 
-## Project Outline
+## Phase II FHIR Common Data Model
 ### Step 1 Create CQL Query Builder: Investigator builds query and forwards to data partners
-1. Investigator uses FHIR Query Builder to define the query
-2. Query Translator transforms the query into a FHIR resource calls
-3. Provide query to data partner(s) by placing it in a folder using the appropriate secure protocol (e.g., TLS, sFTP) 
-4. Authentication/Authorization to all tools will be based on NCATS federated Services
+1.	Investigator uses builds a FHIR Query Builder Builder that produces a FHIR API call to define the query
+     A.	Proposed Solution CDL 
+          1.	text editor for complex queries
+          2.	CDS Authoring tool for a UI driven query builder
+
+Query Tool Options
+![](https://github.com/data2health/clinical-adaptor/blob/master/CDS%20Connect%20Query%20Builder%20UI.png)
+
+2. Provide query to data partner(s) by placing it in a folder using the appropriate secure protocol (e.g., TLS, sFTP) )
+3. Authentication/Authorization to all tools will be based on NCATS federated Services
+
 
 ### Step 2 Process FHIR Query: Local Institution/Data partners processes FHIR query
 1. The local institution processes the FHIR query via one of the following options;
@@ -73,8 +81,6 @@ The Clinical-Adapter project uses assets generated from the initial project CDMH
 ### Step 3 Build De-identification FHIR Server (Institutional Appliance)
 1. Create FHIR Server: The FHIR Server is an an appliance that sits behind the data partners fire wall.  
 2. De-identified Service of Identified Clinical Data Warehouse:  The De-identification Process needs to be built to populate the a HIPPA / Safe Harbor compliant de-identification server.
-**Note de-identification resources**
-MITRE MIST (MITRE Identity Scrubber Toolkit) created a de-identification process. https://www.mitre.org/research/technology-transfer/open-source-software/mist-mitre-identity-scrubber-toolkit-version-13  This is potentially available to HHS as an open source project 
 3. The FHIR Server - is populated using HL7 FHIR Bulk.  Must confirm that institutional EMR support FHIR Search API (http://www.hl7.org/fhir/search.html) and/or the FHIR Bulk Data API (https://github.com/smart-on-fhir/fhir-bulk-data-docs).
 Note initial pull will be limited to ONC US core data sets 
  
@@ -122,6 +128,10 @@ https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki/tree/master/Source/Cook
 Educational presentations for CQL:
 https://ecqi.healthit.gov/cql-clinical-quality-language#quicktabs-tabs_cql3
 
+###  AHRQ’s: Clinical Decision Support (CDS) Connect
+https://cds.ahrq.gov/cdsconnect
+
+
 ###  CQL Specification: 
 https://cql.hl7.org/
 
@@ -147,4 +157,8 @@ https://github.com/cqframework/cqf-measures
 
 Opioid Decision Support: 
 https://github.com/cqframework/opioid-cds
+
+###  De-identification Resources
+NLP Deidentification: MITRE MIST (MITRE Identity Scrubber Toolkit) https://www.mitre.org/research/technology-transfer/open-source-software/mist-mitre-identity-scrubber-toolkit-version-13  
+
 
